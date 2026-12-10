@@ -1,5 +1,5 @@
 {
-  "sqlite_version": "3.54.1",
+  "sqlite_version": "3.55.0",
   "row_bridge_abi": 1,
   "row_bridge_sha256": "923faef7425727a9c5e69d688b2dae1f4966534b8d2ca9f8df3e86dee84c8aab",
   "exec_bridge_abi": 1,
@@ -10,11 +10,11 @@
   "float_abi": "softfloat",
   "minimum_os": "MIPS32r2, glibc 2.17",
   "filename": "libsqlite3.so",
-  "sha256": "6bc8701bdc085d5aef20606919dd5a423c8883f3f8ea8a7b3e8b3de8b2f10693",
-  "size": 2060068,
-  "source_url": "https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip",
-  "source_sha256": "0a9c8e34352dad46006aa82836d5383bff9dc6bc9ce5a60553c05aa30e6ad1f9",
-  "source_sha3_256": "92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30",
+  "sha256": "70579df6c484873a926c2a8579c97d8df153280dd0e3f4fc3d63b02303b8f468",
+  "size": 2104524,
+  "source_url": "https://www.sqlite.org/2026/sqlite-amalgamation-3550000.zip",
+  "source_sha256": "c3408626159420e3096ff78825648787eb92e3e1250ecbae1ea096cfeb1fd782",
+  "source_sha3_256": "d1ae05ff834bde94ce8d795034d3727ea12fae09711b96703539ba580b824214",
   "compiler": "Zig 0.17.0; clang version 22.1.8",
   "flags": [
     "-target",
@@ -38,6 +38,6 @@
     "-lpthread",
     "-ldl"
   ],
-  "build_commit": "741503efb3d76db749dc3770dd394e99ae1d9665",
-  "build_run": "https://github.com/yuhaiin/purego-sqlite-embed/actions/runs/41793502034"
+  "build_commit": "4121a04c61b82a0632fb38853e9897ce3350f071",
+  "build_run": "https://github.com/yuhaiin/purego-sqlite-embed/actions/runs/48615152068"
 }
