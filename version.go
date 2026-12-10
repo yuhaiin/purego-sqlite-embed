@@ -2,4 +2,4 @@
 
 package sqliteembed
 
-const SQLiteVersion = "3.54.1"
+const SQLiteVersion = "3.55.0"

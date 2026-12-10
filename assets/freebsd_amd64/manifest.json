@@ -1,5 +1,5 @@
 {
-  "sqlite_version": "3.54.1",
+  "sqlite_version": "3.55.0",
   "row_bridge_abi": 1,
   "row_bridge_sha256": "923faef7425727a9c5e69d688b2dae1f4966534b8d2ca9f8df3e86dee84c8aab",
   "exec_bridge_abi": 1,
@@ -10,11 +10,11 @@
   "float_abi": "",
   "minimum_os": "FreeBSD 14.3",
   "filename": "libsqlite3.so",
-  "sha256": "0a72d43aebd74fd1a16bae8ef84a4545c3dce3685d5cd9850fea0fbd0c312182",
-  "size": 1622608,
-  "source_url": "https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip",
-  "source_sha256": "0a9c8e34352dad46006aa82836d5383bff9dc6bc9ce5a60553c05aa30e6ad1f9",
-  "source_sha3_256": "92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30",
+  "sha256": "21a27043ab6daf06db3cdb1fb0b1eef80d74fd366691441731e16cba9f7486c5",
+  "size": 1656736,
+  "source_url": "https://www.sqlite.org/2026/sqlite-amalgamation-3550000.zip",
+  "source_sha256": "c3408626159420e3096ff78825648787eb92e3e1250ecbae1ea096cfeb1fd782",
+  "source_sha3_256": "d1ae05ff834bde94ce8d795034d3727ea12fae09711b96703539ba580b824214",
   "compiler": "FreeBSD clang version 19.1.7 (https://github.com/llvm/llvm-project.git llvmorg-19.1.7-0-gcd708029e0b2)",
   "flags": [
     "-O2",
@@ -31,6 +31,6 @@
     "-lm",
     "-lpthread"
   ],
-  "build_commit": "741503efb3d76db749dc3770dd394e99ae1d9665",
-  "build_run": "https://github.com/yuhaiin/purego-sqlite-embed/actions/runs/41793502034"
+  "build_commit": "4121a04c61b82a0632fb38853e9897ce3350f071",
+  "build_run": "https://github.com/yuhaiin/purego-sqlite-embed/actions/runs/48615152068"
 }
